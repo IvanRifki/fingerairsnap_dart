@@ -1,0 +1,10 @@
+# ninja log v5
+1	1394	8040700095717517	CMakeFiles/native_fingerprint.dir/src/main/cpp/native_fingerprint.cpp.o	7cf5eb3fe74ba716
+1396	1928	8040700100555139	C:/Users/ivanr/Documents/PANDORA_BOX/PROJECT/fingerairsnap/build/app/intermediates/cxx/RelWithDebInfo/5o6k592p/obj/armeabi-v7a/libnative_fingerprint.so	db25658922114de3
+3	609	8040702696633330	C:/Users/ivanr/Documents/PANDORA_BOX/PROJECT/fingerairsnap/build/app/intermediates/cxx/RelWithDebInfo/5o6k592p/obj/armeabi-v7a/libnative_fingerprint.so	db25658922114de3
+8	584	8040710431548626	C:/Users/ivanr/Documents/PANDORA_BOX/PROJECT/fingerairsnap/build/app/intermediates/cxx/RelWithDebInfo/5o6k592p/obj/armeabi-v7a/libnative_fingerprint.so	db25658922114de3
+14	1794	8040737308555576	C:/Users/ivanr/Documents/PANDORA_BOX/PROJECT/fingerairsnap/build/app/intermediates/cxx/RelWithDebInfo/5o6k592p/obj/armeabi-v7a/libnative_fingerprint.so	db25658922114de3
+8	1926	8040742608393471	CMakeFiles/native_fingerprint.dir/src/main/cpp/native_fingerprint.cpp.o	7cf5eb3fe74ba716
+1928	2510	8040742613423726	C:/Users/ivanr/Documents/PANDORA_BOX/PROJECT/fingerairsnap/build/app/intermediates/cxx/RelWithDebInfo/5o6k592p/obj/armeabi-v7a/libnative_fingerprint.so	db25658922114de3
+11	924	8040750933134861	C:/Users/ivanr/Documents/PANDORA_BOX/PROJECT/fingerairsnap/build/app/intermediates/cxx/RelWithDebInfo/5o6k592p/obj/armeabi-v7a/libnative_fingerprint.so	db25658922114de3
+6	682	8040766304613196	C:/Users/ivanr/Documents/PANDORA_BOX/PROJECT/fingerairsnap/build/app/intermediates/cxx/RelWithDebInfo/5o6k592p/obj/armeabi-v7a/libnative_fingerprint.so	db25658922114de3

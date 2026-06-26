@@ -1,0 +1,7 @@
+[
+{
+  "directory": "C:/Users/ivanr/Documents/PANDORA_BOX/PROJECT/fingerairsnap/android/app/.cxx/RelWithDebInfo/11m1d3l3/x86",
+  "command": "C:\\Users\\ivanr\\AppData\\Local\\Android\\Sdk\\ndk\\25.1.8937393\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe --target=i686-none-linux-android21 --sysroot=C:/Users/ivanr/AppData/Local/Android/Sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dnative_fingerprint_EXPORTS -isystem C:/Users/ivanr/Documents/PANDORA_BOX/PROJECT/fingerairsnap/opencv/sdk/native/jni/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -mstackrealign -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -O2 -fvisibility=hidden -std=gnu++17 -o CMakeFiles\\native_fingerprint.dir\\src\\main\\cpp\\native_fingerprint.cpp.o -c C:\\Users\\ivanr\\Documents\\PANDORA_BOX\\PROJECT\\fingerairsnap\\android\\app\\src\\main\\cpp\\native_fingerprint.cpp",
+  "file": "C:\\Users\\ivanr\\Documents\\PANDORA_BOX\\PROJECT\\fingerairsnap\\android\\app\\src\\main\\cpp\\native_fingerprint.cpp"
+}
+]

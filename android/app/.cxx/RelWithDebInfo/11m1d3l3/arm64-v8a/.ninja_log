@@ -1,0 +1,19 @@
+# ninja log v5
+0	4666	8040781321881893	CMakeFiles/native_fingerprint.dir/src/main/cpp/native_fingerprint.cpp.o	4296d929ef40e462
+15	981	8040790299495126	C:/Users/ivanr/Documents/PANDORA_BOX/PROJECT/fingerairsnap/build/app/intermediates/cxx/RelWithDebInfo/11m1d3l3/obj/arm64-v8a/libnative_fingerprint.so	397a6cccb1e504f0
+29	4283	8040806482048063	CMakeFiles/native_fingerprint.dir/src/main/cpp/native_fingerprint.cpp.o	6d2f9b5238dbea3f
+4284	4796	8040806486588967	C:/Users/ivanr/Documents/PANDORA_BOX/PROJECT/fingerairsnap/build/app/intermediates/cxx/RelWithDebInfo/11m1d3l3/obj/arm64-v8a/libnative_fingerprint.so	3f4b6a92189c5438
+23	4315	8040814619113107	CMakeFiles/native_fingerprint.dir/src/main/cpp/native_fingerprint.cpp.o	6d2f9b5238dbea3f
+4317	5114	8040814626003989	C:/Users/ivanr/Documents/PANDORA_BOX/PROJECT/fingerairsnap/build/app/intermediates/cxx/RelWithDebInfo/11m1d3l3/obj/arm64-v8a/libnative_fingerprint.so	3f4b6a92189c5438
+27	1280	8040816020333467	C:/Users/ivanr/Documents/PANDORA_BOX/PROJECT/fingerairsnap/build/app/intermediates/cxx/RelWithDebInfo/11m1d3l3/obj/arm64-v8a/libnative_fingerprint.so	3f4b6a92189c5438
+44	1573	8040828962256258	C:/Users/ivanr/Documents/PANDORA_BOX/PROJECT/fingerairsnap/build/app/intermediates/cxx/RelWithDebInfo/11m1d3l3/obj/arm64-v8a/libnative_fingerprint.so	3f4b6a92189c5438
+36	4367	8040834526025975	CMakeFiles/native_fingerprint.dir/src/main/cpp/native_fingerprint.cpp.o	6d2f9b5238dbea3f
+4368	5241	8040834533625582	C:/Users/ivanr/Documents/PANDORA_BOX/PROJECT/fingerairsnap/build/app/intermediates/cxx/RelWithDebInfo/11m1d3l3/obj/arm64-v8a/libnative_fingerprint.so	3f4b6a92189c5438
+24	2504	8040845549447760	CMakeFiles/native_fingerprint.dir/src/main/cpp/native_fingerprint.cpp.o	6d2f9b5238dbea3f
+2505	3035	8040845553996482	C:/Users/ivanr/Documents/PANDORA_BOX/PROJECT/fingerairsnap/build/app/intermediates/cxx/RelWithDebInfo/11m1d3l3/obj/arm64-v8a/libnative_fingerprint.so	3f4b6a92189c5438
+61	2803	8040874182556824	CMakeFiles/native_fingerprint.dir/src/main/cpp/native_fingerprint.cpp.o	6d2f9b5238dbea3f
+2803	3345	8040874187111106	C:/Users/ivanr/Documents/PANDORA_BOX/PROJECT/fingerairsnap/build/app/intermediates/cxx/RelWithDebInfo/11m1d3l3/obj/arm64-v8a/libnative_fingerprint.so	3f4b6a92189c5438
+16	2117	8040879659569997	CMakeFiles/native_fingerprint.dir/src/main/cpp/native_fingerprint.cpp.o	6d2f9b5238dbea3f
+2118	2686	8040879664581684	C:/Users/ivanr/Documents/PANDORA_BOX/PROJECT/fingerairsnap/build/app/intermediates/cxx/RelWithDebInfo/11m1d3l3/obj/arm64-v8a/libnative_fingerprint.so	3f4b6a92189c5438
+7	4524	8040883567345684	CMakeFiles/native_fingerprint.dir/src/main/cpp/native_fingerprint.cpp.o	6d2f9b5238dbea3f
+4525	5479	8040883575501334	C:/Users/ivanr/Documents/PANDORA_BOX/PROJECT/fingerairsnap/build/app/intermediates/cxx/RelWithDebInfo/11m1d3l3/obj/arm64-v8a/libnative_fingerprint.so	3f4b6a92189c5438
